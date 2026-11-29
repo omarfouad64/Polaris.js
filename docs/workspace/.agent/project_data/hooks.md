@@ -1,6 +1,6 @@
 # Custom Hooks - Project Polaris
 
-This document lists and describes the custom React hooks implemented to manage state and data for the Polaris frontend.
+Use this catalogue to find feature hooks. Check their current implementations and [the architecture guide](../../../architecture.md) before changing state ownership.
 
 ## Global Context Hooks
 
@@ -19,7 +19,7 @@ This document lists and describes the custom React hooks implemented to manage s
 - **Source:** `src/hooks/useUsers.ts`
 - **Purpose:** Simulates a backend database for user management.
 - **Key Features:**
-    - **In-Memory Storage:** Maintains a list of registered users for the duration of the browser session.
+    - **Redux and browser storage:** Reads user records from the database selector and dispatches registrations to the Redux slice.
     - **Dummy Data:** Pre-populated with default accounts for Students, Admins, Employers, and Instructors.
     - **Functions:**
         - `registerUser(username, role, password)`: Appends a new user to the mock database.

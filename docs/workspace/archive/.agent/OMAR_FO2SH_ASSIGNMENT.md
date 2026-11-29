@@ -1,5 +1,7 @@
 # Omar Fo2sh — Assignment & Prerequisite Guide
 
+This is the historical course assignment. Use the [current setup guide](../SETUP_GUIDE.md) for Node.js requirements, dependency installation, and verification commands. The [project history](../docs/project-history.md) links the landed work to its commits.
+
 **Team Member:** Omar Fo2sh  
 **Total Story Points:** 48 pts  
 **Number of Requirements:** 18  

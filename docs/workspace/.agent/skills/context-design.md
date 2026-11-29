@@ -13,7 +13,7 @@ Invoke this skill when:
 - **Feature description** — what the context needs to track (from PLAN.md).
 - **State keys** — list of data fields the context must hold (from PLAN.md, Section 5).
 - **Actions** — list of update operations consumers need (e.g., "set active project", "add notification").
-- [`globalContext.tsx`](../../src/globalContext.tsx) — the existing global context (read this to avoid duplicating existing state and to match the established pattern).
+- [`globalContext.tsx`](../../../../src/globalContext.tsx) — the existing global context (read this to avoid duplicating existing state and to match the established pattern).
 
 ## Steps
 

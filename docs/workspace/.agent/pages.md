@@ -1,3 +1,7 @@
+# Course page blueprint
+
+This document describes the planned course interface. Use the [current router](../../../src/routes.tsx) and [architecture guide](../../architecture.md) to confirm the routes and behavior implemented in the prototype.
+
 ## Login
 **Description:** Secure entry point for all users (Student, Instructor, Admin, Employer) to access their accounts.
 
