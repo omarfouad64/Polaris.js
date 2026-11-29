@@ -11,7 +11,7 @@ Polaris.js is a React single-page application. Vite serves the client and bundle
 | Persistence | [persistence.ts](../src/store/persistence.ts) | Read and write the Redux database under `polaris_db`. Some existing hooks, such as [instructor feedback](../src/hooks/useInstructorFeedback.ts), also keep local feature state. |
 | UI | [pages](../src/pages/), [hooks](../src/hooks/), [components](../src/components/), [index.css](../src/index.css) | Render role workflows, expose feature logic, and apply shared Tailwind design tokens. |
 
-The data flow is **page → feature hook → Redux action → database state → browser storage**. A reload uses stored values and defaults from the seed. Session context and client route checks support the demo. The Academic Project brief describes broader security and storage requirements. [Reference guide](reference-guide.md)
+The data flow is **page → feature hook → Redux action → database state → browser storage**. A reload uses stored values and defaults from the seed. Session context and client route checks support the demo. [Demo accounts, data, and reset](demo-data.md) · [Course requirements](reference-guide.md)
 
 ## Main routes
 

@@ -1,6 +1,6 @@
 # Polaris.js workspace
 
-The Spring 2026 project used `.agent/` for requirements, design references, and implementation guidance. This directory preserves that internal structure and groups the original working notes with the current maintenance guides. Run application commands from the repository root.
+The CSEN 603 Software Engineering course project used `.agent/` for requirements, design references, and implementation guidance. This directory preserves that internal structure and groups the original working notes with the current maintenance guides. Run application commands from the repository root.
 
 ## Active guidance
 
@@ -19,7 +19,7 @@ Keep each current feature plan at `docs/workspace/plans/<topic>/PLAN.md` so the 
 
 ## Original references and archive
 
-[RequiredData.md](reference/RequiredData.md) and [demi_relation.md](reference/demi_relation.md) explain the course data design. Use [the current types](../../src/types.ts) and [seed data](../../src/store/initialData.ts) to confirm the active implementation. The original source documents stay in [ref/](../../ref/), with a [reference guide](../reference-guide.md) that maps course requirements to code.
+[RequiredData.md](reference/RequiredData.md) and [demi_relation.md](reference/demi_relation.md) explain the course data design. Use [the current types](../../src/types.ts) and [seed data](../../src/store/initialData.ts) to confirm the active implementation. The [demo data guide](../demo-data.md) lists the current accounts and reset steps. The original source documents stay in [ref/](../../ref/), with a [reference guide](../reference-guide.md) that maps course requirements to code.
 
 The [workspace archive](archive/README.md) contains completed plans, fixture notes, past audits, and the original workspace snapshots. It includes the original versions of the setup, agent usage, and architecture guides alongside their current counterparts.
 

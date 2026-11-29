@@ -1,6 +1,6 @@
 # Project history and attribution
 
-Polaris began as a group project for the Spring 2026 Software Engineering course at the German University in Cairo. This repository continues the project independently under the personal GitHub account of [omarfouad64 (Fo2sh)](https://github.com/omarfouad64). The original commit objects retain their authors, dates, messages, and parent relationships. [University repository](https://github.com/Software-Engineering-Spring-2026/Polaris.js)
+Polaris began as a group project for CSEN 603 Software Engineering at the German University in Cairo. This repository continues the project independently under the personal GitHub account of [omarfouad64 (Fo2sh)](https://github.com/omarfouad64). The original commit objects retain their authors, dates, messages, and parent relationships. [University repository](https://github.com/Software-Engineering-Spring-2026/Polaris.js)
 
 ## Academic contributions by Fo2sh
 
