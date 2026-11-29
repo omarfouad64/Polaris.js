@@ -1,14 +1,14 @@
 # Agent Orchestrator — Project Polaris
 
-This file is the **single entry point** for any agent working on Project Polaris. It describes the platform, the available sub-agents and skills, the handoff protocol between them, and the definition of a done feature. Read this file first, then follow the links it points to.
+Start with the root [AGENTS.md](../../../AGENTS.md). For feature additions, maintenance, and polish, follow the original [feature workflow](workflow.md) with the design references and gates in this guide. Apply the [documentation workflow](../../documentation-workflow.md) to the DOCUMENT step and documentation-only tasks. It takes precedence on documentation conflicts.
 
 ---
 
 ## Project Context
 
-**Project Polaris** is a frontend-only portfolio hosting platform built for GUC (German University in Cairo). It serves four user roles — **Student**, **Course Instructor**, **Employer**, and **Administrator** — and provides project discovery, portfolio management, internship search, and academic collaboration features. There is no backend; all data is served via hardcoded dummy data accessed through custom React hooks.
+**Project Polaris** is a frontend portfolio platform built for the German University in Cairo. It serves students, course instructors, employers, and administrators. The portal uses local demo data for project discovery, portfolios, internships, and collaboration. [Architecture guide](../../architecture.md)
 
-**Stack:** React 19, TypeScript (strict), Vite, Tailwind CSS v4, React Router v7, React Context (no Redux, no Zustand).
+The stack uses React 19, TypeScript 6, Vite 8, Tailwind CSS 4, React Router 7, Redux Toolkit, and React Context.
 
 **Key documentation:**
 - [`requirements.md`](./requirements.md) — Full feature requirements (91 items).
@@ -38,7 +38,7 @@ Each file below owns one concern. An agent must read the relevant sub-agent file
 
 ## Available Skills
 
-Skills are atomic, reusable procedures that any agent may invoke. They live in `agent/skills/`.
+Use the [skills](skills/) when their procedures fit the planned feature.
 
 | File | Purpose |
 |---|---|
@@ -83,9 +83,9 @@ A feature is **done** when ALL of the following are true:
 
 ## Data Architecture (CRITICAL)
 
-- **No Backend:** This system has no backend API. All data is hardcoded dummy data.
-- **Hook Encapsulation:** Dummy data MUST be accessed only through custom React hooks (e.g., `usePortfolioData()`). Never import raw data arrays directly into a UI component.
-- **Global State:** Use React Context only for session-level state (e.g., authenticated user). Do not use Context as a replacement for local state.
+- Use the Redux database for shared demo records. It loads the seed and persists changes in the current browser.
+- Use existing feature hooks to read and mutate records. Add seed fixtures in the store when a change needs new sample data.
+- Use React Context for the active session. Check each feature's hook before changing local storage behavior.
 
 ---
 

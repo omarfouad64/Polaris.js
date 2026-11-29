@@ -1,6 +1,6 @@
 # Executive Design Decisions - Phase 1
 
-This document records key architectural and design decisions made during the implementation of the Core Auth Flow & Home Shell.
+This document records course-era architectural and design decisions. The [current architecture guide](../../../architecture.md) describes the active routes and Redux-backed persistence. Early decisions such as the module-level mock user store describe the original prototype.
 
 ## 1. Unified Authentication Flow
 - **Decision:** Combined separate "Employer" and "Student" registration/login flows into a single `AuthPage` component.

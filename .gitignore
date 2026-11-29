@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Local academic records and derived reference material
+/ref/MS1/Final.xlsx
+/ref/private/
+/docs/reference-cache/private/
+/docs/screenshots/private/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

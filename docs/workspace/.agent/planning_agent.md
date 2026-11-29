@@ -4,7 +4,7 @@ This file defines the planning agent's responsibilities, inputs, output format, 
 
 **Dependencies:** Read [`agent.md`](./agent.md) before this file.
 
-**Output artefact:** `PLAN.md` (created in the workspace root or a feature-specific scratch folder).
+**Output artefact:** `PLAN.md` in `docs/workspace/plans/<topic>/` for current feature work. The workspace index links to completed course plans.
 
 ---
 

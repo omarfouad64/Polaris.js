@@ -45,16 +45,9 @@ The primary user flow works end-to-end:
 
 ## Testing Toolchain
 
-<!-- TODO: confirm toolchain — No testing framework is listed in package.json as of project initialisation. The following is a recommendation pending team approval. -->
+Run `npm run build` and `npm run lint` from the repository root. The [setup guide](../SETUP_GUIDE.md#check-code-quality) records the imported baseline failures. `package.json` currently has no automated test script.
 
-**Current status:** No automated testing framework is configured in `package.json`.
-
-**Recommended setup (pending approval):**
-- **Unit / Integration:** [Vitest](https://vitest.dev/) — Vite-native, TypeScript-first.
-- **Component / UI:** [@testing-library/react](https://testing-library.com/docs/react-testing-library/intro/) — tests user-facing behaviour, not internals.
-- **End-to-end:** [Playwright](https://playwright.dev/) — for critical user flows (login, registration, project creation).
-
-Until a framework is installed, testing must be performed **manually** following the structured test plan below. The agent must document every manual test case and its result in the output artefact.
+Start `npm run dev` for browser checks. Use a fresh browser profile and synthetic inputs. Cover the affected role, a valid path, an invalid or empty path, and persistence on reload when relevant. The [demo checklist](../SETUP_GUIDE.md#verify-the-demo) provides a reproducible example.
 
 ---
 

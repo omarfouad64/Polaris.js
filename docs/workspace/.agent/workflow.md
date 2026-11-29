@@ -1,5 +1,11 @@
 # Feature Implementation Workflow — Project Polaris
 
+Read [AGENTS.md](../../../AGENTS.md) for repository-wide instructions and the branch and commit conventions. This workflow applies to feature additions, fixes, maintenance, refactoring, and polish.
+
+During DOCUMENT, apply the [documentation workflow](../../documentation-workflow.md) to the affected docs alongside the original project notes. Its guidance takes precedence on documentation conflicts. Read the original notes first so changes retain their project context.
+
+The original `.agent/` hierarchy lives under `docs/workspace/`. Paths to `Design/`, `skills/`, and `project_data/` below are relative to this file. Place current plans under `docs/workspace/plans/<topic>/PLAN.md`.
+
 This file is the **single authoritative sequence** that every feature agent must follow from start to finish. No step may be skipped. Each step has a gate; the gate must pass before the next step begins.
 
 **Dependencies:** Read [`agent.md`](./agent.md) before this file. Refer to [`planning_agent.md`](./planning_agent.md), [`review_agent.md`](./review_agent.md), [`styling.md`](./styling.md), and [`testing.md`](./testing.md) at their respective steps.
@@ -15,9 +21,10 @@ Feature Implementation Workflow
 ================================
 
 1. READ  — Read agent.md, planning_agent.md, styling.md, testing.md, and the
-           relevant design files in agent/Design/ before writing anything.
+           relevant design files in Design/ before writing anything.
            Also read project_data/architecture.md and project_data/components.md
            to understand what already exists.
+           Record existing build or test failures that may affect later gates.
            Gate: You can accurately describe the feature's scope, affected pages,
                  and existing components that will be reused.
 
@@ -56,7 +63,8 @@ Feature Implementation Workflow
            - Add any new global components to project_data/components.md.
            - Add any new global hooks to project_data/hooks.md.
            - Add any significant architectural decisions to project_data/decisions.md.
-           Gate: project_data/ accurately reflects the current state of the codebase.
+           - Apply docs/documentation-workflow.md to the affected documentation.
+           Gate: project_data/ and any updated documentation reflect the verified implementation.
 
 8. DONE  — All checklist items checked. Feature is complete.
            Signal to the orchestrator (agent.md) that the feature is done.

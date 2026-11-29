@@ -1,6 +1,6 @@
 # Project Polaris - Unified Requirements Index
 
-This document serves as an AI-friendly index for all project requirements, including dependencies and implementation notes.
+This course requirements index records the user stories, dependencies, and implementation notes. The [reference guide](../../reference-guide.md) links the original materials to the code and suggests checks for representative workflows.
 
 ## Requirement 1 [4 pts]
 - **Role:** Student/Administrator/ Employer/ Course Instructor
