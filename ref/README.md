@@ -1,6 +1,6 @@
 # Academic references
 
-These Spring 2026 materials describe the original Project Polaris course work. Keep the source files in their milestone directories. The [reference guide](../docs/reference-guide.md) connects them to the implementation.
+These materials describe the original Polaris project for GUC’s CSEN 603 Software Engineering course. Keep the source files in their milestone directories. The [reference guide](../docs/reference-guide.md) connects them to the implementation.
 
 | Reference | Contents |
 | --- | --- |

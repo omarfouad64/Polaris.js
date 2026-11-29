@@ -1,6 +1,6 @@
 # Reading the Polaris.js course references
 
-The Spring 2026 Software Engineering brief defines the Project Portfolio Web Platform for the German University in Cairo. Milestone 1 covers requirements engineering. Milestone 2 covers the React frontend prototype with dummy data. The assignment covers the class diagram and design patterns. [Original brief](../ref/MS1/MS1%20%2B%20MS2%20Project%20Description.pdf) · [Searchable copy](reference-cache/MS1/MS1%20%2B%20MS2%20Project%20Description.md) · [Cache manifest](reference-cache/README.md)
+The brief for GUC’s CSEN 603 Software Engineering course defines the Project Portfolio Web Platform. Milestone 1 covers requirements engineering. Milestone 2 covers the React frontend prototype with demo data. The assignment covers the class diagram and design patterns. [Original brief](../ref/MS1/MS1%20%2B%20MS2%20Project%20Description.pdf) · [Searchable copy](reference-cache/MS1/MS1%20%2B%20MS2%20Project%20Description.md) · [Cache manifest](reference-cache/README.md)
 
 ## From a requirement to the implementation
 

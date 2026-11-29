@@ -9,9 +9,9 @@
 
 ## Overview
 
-Polaris.js is a project and portfolio portal built for the German University in Cairo. Students can showcase course and bachelor projects, find collaborators, and explore internships. Instructors can discover work and manage course relationships, employers can review talent and applicants, and administrators can manage verification and moderation.
+Polaris.js is a React portal for academic projects, student portfolios, and internships. Students can showcase course and bachelor projects, find collaborators, and explore internships. Instructors, employers, and administrators have their own views for feedback, recruiting, and verification.
 
-The academic prototype runs in the browser with sample data. [Run it locally](#getting-started) · [See the demo](#screenshots-and-demonstration) · [Browse contributor guides](docs/workspace/README.md)
+The academic prototype runs in the browser with sample data. [Run it locally](#getting-started) · [Demo accounts and data](docs/demo-data.md) · [Contributor guides](docs/workspace/README.md)
 
 ## Key features
 
@@ -26,7 +26,7 @@ The shared Search view brings instructors, projects, and portfolios together. Se
 
 ## Screenshots and demonstration
 
-1. Choose **Sign Up**, select **Student**, and use a synthetic name and an address ending in `@guc.edu.eg`, such as `polaris.docs@guc.edu.eg`, with a throwaway password.
+1. Choose **Sign In** and use the Alice Smith student fixture. [Demo email and password](docs/demo-data.md#demo-accounts)
 2. Open **Search**, enter `Microservices Gateway`, and select the matching project card. Its details page shows the project summary and associated information.
 3. Return to Search and clear the query to see suggested results. Reload the page to check that the session persists in the same browser.
 
@@ -84,6 +84,10 @@ npm run dev
 
 From the repository root, run the command and open the URL printed by Vite, usually `http://localhost:5173`. If the default port is unavailable, use `npm run dev -- --host 127.0.0.1 --port 43173 --strictPort` and open `http://127.0.0.1:43173/`.
 
+### Demo data
+
+The app seeds 15 demo logins and fixtures for projects, portfolios, courses, internships, and moderation. Redux saves changes in the current browser under `localStorage.polaris_db`. The [demo data guide](docs/demo-data.md) lists every account, explains which screens to try, and shows how to restore the seed. [Seed file](src/store/initialData.ts)
+
 ## Testing and quality assurance
 
 | Command | Purpose | Current baseline |
@@ -129,11 +133,11 @@ Start with the [workspace index](docs/workspace/README.md) for the active guides
 
 ## Original academic project
 
-This project originated as a collaborative academic project developed during the Software Engineering course in Spring 2026 at the German University in Cairo. This repository is an independently maintained continuation, preserving the original development history and contributor attribution. Subsequent work focuses on documentation, maintainability, code quality, and developer experience. [University repository](https://github.com/Software-Engineering-Spring-2026/Polaris.js) · [Project history](docs/project-history.md)
+Polaris.js began as a group project for GUC’s CSEN 603 Software Engineering course. This repository continues the project independently and preserves the original development history and contributor attribution. [University repository](https://github.com/Software-Engineering-Spring-2026/Polaris.js) · [Project history](docs/project-history.md)
 
 ## My contributions
 
-Fo2sh contributed the student portfolio, instructor profiles and discovery, project collaboration and invitations, and feedback and moderation workflows during the course. The [contribution notes](docs/project-history.md#academic-contributions-by-fo2sh) link to the original commits.
+[omarfouad64 (Fo2sh)](https://github.com/omarfouad64) contributed the student portfolio, instructor profiles and discovery, project collaboration and invitations, and feedback and moderation workflows during the course. See the [contribution notes](docs/project-history.md#academic-contributions-by-fo2sh) for the original commits.
 
 ## Post-course improvements
 

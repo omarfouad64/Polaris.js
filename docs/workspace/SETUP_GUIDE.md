@@ -21,6 +21,8 @@ Open `http://127.0.0.1:43173/`. Browser storage belongs to the current origin. A
 
 ## Verify the demo
 
+To try any role without creating an account, choose **Sign In** and use the [seeded demo logins](../demo-data.md#demo-accounts). The checklist below exercises registration and search in a fresh browser session.
+
 | Action | Expected result |
 | --- | --- |
 | Open the app with a fresh browser session. | The app redirects to its login page. |
@@ -30,7 +32,7 @@ Open `http://127.0.0.1:43173/`. Browser storage belongs to the current origin. A
 | Enter a query with no match. | The Projects section shows its empty state. |
 | Reload the Search page. | The current Student session stays active in the same browser. |
 
-The demo accepts a throwaway password. Use fictional accounts and files. To reset all Polaris session and demo data for that origin, clear its site storage or use a fresh browser profile.
+The demo accepts a throwaway password. Use fictional accounts and files. The [demo data guide](../demo-data.md#storage-and-reset) explains how to restore the database or clear all site data.
 
 ## Check code quality
 
